@@ -1,0 +1,63 @@
+using System;
+					
+public class Program
+{
+	public static void Main()
+	{
+		Console.WriteLine("Hello World");
+		
+		double num1=0;
+		double num2=0;
+		double num3=0;
+		string nombre="Javier";
+		string apellido="Colphan";
+		double acum=0;
+		double bas =0;
+		double altura=0;
+		double x=5;
+		double y=10;
+		double aux=0;
+		double auxs=0;
+		double area=0;
+		
+		Console.WriteLine("Digita el numero 1");
+		num1 = double.Parse(Console.ReadLine());
+		
+		Console.WriteLine("Digita el numero 2");
+		num2 = double.Parse(Console.ReadLine());
+		
+		Console.WriteLine("Digita el numero 3");
+		num3 = double.Parse(Console.ReadLine());
+		
+		Console.WriteLine("Digita la base ");
+		bas = double.Parse(Console.ReadLine());
+		
+		Console.WriteLine("Digita la altura ");
+		altura = double.Parse(Console.ReadLine());
+		
+		double totalsuma=num1+num2;
+		double totalres=num1-num2-num3;
+		double totalmult=num1*num2*num3;
+		double totaldiv=num1/num2;
+		
+		double totalacum=acum+5;
+		totalacum=totalacum+10;
+		totalacum=totalacum+20;
+		
+		aux = x;
+        x = y;
+        y = aux;
+		
+		double ArRecta= bas*altura;
+		
+		Console.WriteLine("Suma: " + totalsuma);
+		Console.WriteLine("Resta: " + totalres);
+		Console.WriteLine("Multiplicacion: " + totalmult);
+		Console.WriteLine("Division: " + totaldiv);
+		Console.WriteLine("Acumulado: " + totalacum);
+		Console.WriteLine("X es: " + x + " Y es: "+ y);
+		
+		Console.WriteLine("hola, mi nombres es " + nombre + " " +apellido);
+	
+	}
+}

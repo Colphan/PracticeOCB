@@ -1,0 +1,62 @@
+public static void Main()
+	{
+		double saldo=0;
+		double monton=0;
+		
+		 Console.Write("Bienvenido al Cajero Automático. Por favor, ingrese su saldo inicial: ");
+         saldo = Convert.ToDouble(Console.ReadLine());
+
+        // Variable para controlar el bucle principal
+        bool continuar = true;
+
+        // 2. BUCLE PRINCIPAL: Mientras 'continuar' sea true, el programa se ejecuta.
+        while (continuar)
+        {
+            // 3. MENÚ DE OPCIONES
+            Console.WriteLine("\n--- MENÚ DEL CAJERO ---");
+            Console.WriteLine("1. Ver Saldo");
+            Console.WriteLine("2. Depositar Dinero");
+            Console.WriteLine("3. Retirar Dinero");
+            Console.WriteLine("4. Salir");
+            Console.Write("Por favor, elija una opción (1-4): ");
+			
+			int opcion = Convert.ToInt32(Console.ReadLine());
+	
+	  switch (opcion){		  
+			  
+    case 1:
+	     Console.WriteLine($"\n✅ Su saldo actual es: ${saldo}");
+        break; 
+
+    case 2:
+	     Console.Write("Ingrese la cantidad a depositar: ");
+		 double	montoDeposito = Convert.ToDouble(Console.ReadLine());  
+		 saldo+=montoDeposito;
+		 Console.WriteLine($"\n✅ Depósito exitoso. Su nuevo saldo es: ${saldo}");
+        break;
+
+    case 3:
+		 Console.Write("Ingrese la cantidad a retirar: ");
+		 double	montoRetiro = Convert.ToDouble(Console.ReadLine());
+			  
+			 if(montoRetiro>saldo){
+			 Console.WriteLine("\n❌ Saldo insuficiente. No puede retirar esa cantidad.");	 
+			 }else{
+			 saldo-=montoRetiro;
+			 Console.WriteLine($"\n✅ Retiro exitoso. Su nuevo saldo es: ${saldo:F2}");
+			 }
+			 
+        break;
+		  case 4: 
+			   Console.WriteLine("\n Garcias por su visita.");
+			  continuar = false; // Esto hará que el bucle 'while' termine
+            break;
+			  
+		 default: // Opción no válida
+         Console.WriteLine("\n❌ Opción no válida. Por favor, intente de nuevo.");
+            break;
+
+}
+	}
+}
+
